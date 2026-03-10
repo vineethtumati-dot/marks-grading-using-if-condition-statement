@@ -1,0 +1,43 @@
+package vineeth;
+
+   public class forloop {
+	
+static void checkgrade( int marks ) {
+			 
+		
+		
+		if (marks >= 0 && marks <=35) {
+			System.out.println("Fail");
+		}
+		
+		
+		else  if (marks >= 36 && marks <=50){
+			System.out.println("D grade");
+		}
+		else if (marks >=51 && marks <=75) {
+			System.out.println("C grade");
+		}
+		else if (marks >=76 && marks <=90) {
+			System.out.println("B grade");
+		}
+		else if (marks >=91 && marks <=100) {
+			System.out.println("A grade");
+		}
+		else {
+				System.out.println("Invalid marks");
+			}
+
+}
+   
+	
+
+		
+	
+	public static void main(String[]args) {
+         checkgrade(20);
+         checkgrade(40);
+         checkgrade(60);
+         checkgrade(80);
+         checkgrade(95);
+         checkgrade(110);
+         
